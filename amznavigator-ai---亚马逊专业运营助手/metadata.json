@@ -1,0 +1,8 @@
+
+{
+  "name": "AmzNavigator AI - 亚马逊专业运营助手",
+  "description": "一款专为亚马逊卖家设计的智能化运营工具，集成实时市场搜索、多模态数据分析（图片/文本）、问题诊断与解决方案生成，以及基于AI驱动的竞品情报搜集功能。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
